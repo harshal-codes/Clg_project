@@ -1,0 +1,25 @@
+{
+  "trained_at": "2025-11-06T16:53:22.025584",
+  "dataset_size": 1000,
+  "rf_accuracy": 0.895,
+  "xgb_accuracy": 0.91,
+  "classes": [
+    "benign",
+    "malicious",
+    "suspicious"
+  ],
+  "feature_names": [
+    "hour",
+    "day_of_week",
+    "day_of_month",
+    "month",
+    "source_is_private",
+    "dest_is_private",
+    "bytes_transferred",
+    "protocol_encoded",
+    "action_encoded",
+    "log_type_encoded",
+    "user_agent_encoded",
+    "request_path_encoded"
+  ]
+}
