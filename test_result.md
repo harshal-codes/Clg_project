@@ -153,15 +153,18 @@ backend:
   
   - task: "Logs API (Get/Filter)"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Implemented endpoints to fetch logs with filtering by threat type. Needs testing."
+      - working: true
+        agent: "testing"
+        comment: "✅ TESTED: Logs API working perfectly! GET /api/logs returns 100 logs with all ML prediction fields. Filtering works correctly: malicious (19 logs), suspicious (79 logs), benign (100 logs). All logs contain proper ML predictions with confidence scores."
   
   - task: "Alerts API with Feedback System"
     implemented: true
