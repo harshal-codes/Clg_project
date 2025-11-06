@@ -168,15 +168,18 @@ backend:
   
   - task: "Alerts API with Feedback System"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Implemented alerts retrieval and feedback system allowing analysts to mark alerts as true_positive, false_positive, etc. with comments. Needs testing."
+      - working: true
+        agent: "testing"
+        comment: "✅ TESTED: Alerts API working perfectly! Retrieved 98 total alerts, 98 active alerts, 19 high severity alerts. Feedback system working - successfully submitted feedback 'true_positive' with comment 'Verified threat' for alert. Filtering by status and severity works correctly."
   
   - task: "Dashboard Statistics API"
     implemented: true
