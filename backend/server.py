@@ -105,6 +105,10 @@ class AlertFeedback(BaseModel):
     feedback: str  # true_positive, false_positive, true_negative, false_negative
     comment: Optional[str] = None
 
+class LogReview(BaseModel):
+    classification: str  # threat, normal
+    comment: Optional[str] = None
+
 class ChatMessage(BaseModel):
     message: str
     context: Optional[str] = "general"  # general, ddos, system
