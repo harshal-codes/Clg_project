@@ -1,0 +1,31 @@
+=== Threat Detection Analysis Report ===
+
+Total entries analyzed: 1000
+
+Threat Distribution:
+threat_label
+benign        904
+suspicious     77
+malicious      19
+
+=== Model Performance Metrics ===
+              precision    recall  f1-score   support
+
+      benign       0.90      0.90      0.90       904
+   malicious       0.00      0.00      0.00        19
+  suspicious       0.01      0.01      0.01        77
+
+    accuracy                           0.81      1000
+   macro avg       0.30      0.30      0.30      1000
+weighted avg       0.81      0.81      0.81      1000
+
+=== Threat Detection by Protocol ===
+threat_label    benign  malicious  suspicious
+protocol                                     
+FTP           0.843137   0.000000    0.156863
+HTTP          0.918269   0.019231    0.062500
+HTTPS         0.950000   0.010000    0.040000
+ICMP          0.738636   0.011364    0.250000
+SSH           0.803571   0.125000    0.071429
+TCP           0.923695   0.012048    0.064257
+UDP           0.945946   0.013514    0.040541

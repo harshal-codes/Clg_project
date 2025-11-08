@@ -57,14 +57,24 @@ const Alerts = () => {
   };
 
   const getStatusBadge = (status) => {
+    const statusText = status || 'unknown';
     const colors = {
       active: 'bg-red-500/20 text-red-400 border-red-500/30',
       resolved: 'bg-green-500/20 text-green-400 border-green-500/30',
-      false_positive: 'bg-blue-500/20 text-blue-400 border-blue-500/30'
+      false_positive: 'bg-blue-500/20 text-blue-400 border-blue-500/30',
+      unknown: 'bg-gray-500/20 text-gray-400 border-gray-500/30'
     };
+    
+    // Convert snake_case to Title Case and handle undefined status
+    const displayText = statusText
+      .toString()
+      .split('_')
+      .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+      .join(' ');
+      
     return (
-      <Badge className={colors[status] || 'bg-gray-500/20 text-gray-400'}>
-        {status.replace('_', ' ')}
+      <Badge className={colors[statusText] || colors.unknown}>
+        {displayText}
       </Badge>
     );
   };

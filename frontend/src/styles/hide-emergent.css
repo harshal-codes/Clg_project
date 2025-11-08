@@ -1,0 +1,16 @@
+/* Hide Emergent badge and related elements */
+#emergent-badge,
+[href*="emergent.sh"],
+[href*="emergentagent.com"],
+[style*="emergent"],
+[class*="emergent"],
+[data-emergent] {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    position: absolute !important;
+    left: -9999px !important;
+}
